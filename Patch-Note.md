@@ -38,6 +38,7 @@ _Easy to find out these tags_ : _**[Fix Error]** / **[Develop]** / **[Update]**_
 #140: **[Update]** builder add comments
 ***
 #139: **[Develop]** `valve config --edit`
+
 #138:
 - **[Fix Error]** `valve install`
 - **[Update]** valve developer mode -> add symbolic link with main source
@@ -50,6 +51,7 @@ _Easy to find out these tags_ : _**[Fix Error]** / **[Develop]** / **[Update]**_
 - **[Fix Error]** `valve fetch` using valve-template
 ***
 #133: **[Fix Error]** `valve search`
+
 #132: **[Fix Error]** change command order in npm template 
 ***
 #131: **[Fix Error]** `valve off`
