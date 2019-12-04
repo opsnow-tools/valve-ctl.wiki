@@ -1,7 +1,7 @@
 Welcome to the valve-ctl 2.0 wiki!
 ***
 
-#120: [Fix Error]
+#120: **[Fix Error]**
 
 #119: Develop `valve config`
 
