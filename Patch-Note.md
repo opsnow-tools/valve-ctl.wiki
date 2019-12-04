@@ -1,5 +1,4 @@
 # Valve-ctl Patch notes
-**
 
 _Easy to find out PR #Number_
 
