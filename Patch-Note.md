@@ -1,6 +1,7 @@
 # Welcome to the valve-ctl 2.0 wiki!
 
-_Easy to Find out these tags_ : _**[Fix Error]** / **[Develop]** / **[Update]**_
+_Easy to find out PR #Number_
+_Easy to find out these tags_ : _**[Fix Error]** / **[Develop]** / **[Update]**_
 ***
 
 ***
