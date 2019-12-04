@@ -1,7 +1,8 @@
 Welcome to the valve-ctl 2.0 wiki!
 ***
 
-#120: 
+#120: [Fix Error]
+
 #119: Develop `valve config`
 
 #118: Develop `valve version`
@@ -10,7 +11,7 @@ Welcome to the valve-ctl 2.0 wiki!
 
 #116: Develop `valve chart tag`
 ***
-#115: Add CODEOWNER [Update]
+#115: [Update] Add CODEOWNER 
 
 #114: Add `R template` [Update]
 
@@ -37,6 +38,7 @@ Welcome to the valve-ctl 2.0 wiki!
 #103: Develop `valve on`
 ***
 #102: Develop `valve toolbox install` options
+
 #101: Develop `valve repo list`
 ***
 #100: Rebuilding comments for example [Update]
