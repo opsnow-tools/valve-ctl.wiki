@@ -3,23 +3,37 @@ Welcome to the valve-ctl 2.0 wiki!
 
 #120: 
 #119: Develop `valve config`
+
 #118: Develop `valve version`
+
 #117: Develop `valve update`
+
 #116: Develop `valve chart tag`
 ***
 #115: Add CODEOWNER [Update]
+
 #114: Add `R template` [Update]
+
 #113: Develop `valve chart version`
+
 #112: Develop `valve chart list`
+
 #111: Develop `valve repo remove`
+
 #110: Develop `valve repo add`
 ***
 #109: Rebuilding config in common.sh [Update]
+
 #108: Develop `valve get`
+
 #107: Develop `valve top`
+
 #106: Develop `valve log`
+
 #105: Develop `valve ssh`
+
 #104: Develop `valve off`
+
 #103: Develop `valve on`
 ***
 #102: Develop `valve toolbox install` options
