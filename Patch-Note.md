@@ -5,6 +5,7 @@ _Easy to Find out these tags_ : _**[Fix Error]** / **[Develop]** / **[Update]**_
 
 ***
 #150: **[Update]** `valve help` main help
+
 #149: **[Update]** Add CODEOWNER
 ***
 #147: **[Fix Error]** `valve top` if statement in -v option error 
@@ -14,16 +15,22 @@ _Easy to Find out these tags_ : _**[Fix Error]** / **[Develop]** / **[Update]**_
 #145: **[Fix Error]** `valve chart` not register variable(CHARTMUSEUM, REGISTRY)
 ***
 #144: **[Fix Error]** `valve install` config error
+
 #143: **[Update]** `valve toolbox install` add tool(tfenv)
 ***
 #142: **[Fix Error]** `valve chart version`
 ***
 #141: 
 - **[Update]** `valve install` Add & modify default repository
+
 - **[Update]** `valve repo add`
+
 - **[Update]** `valve repo list`
+
 - **[Update]** `valve search`
+
 - **[Update]** `valve fetch`
+
 - **[Update]** `valve on`
 ***
 #140: **[Update]** builder add comments
