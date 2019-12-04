@@ -1,9 +1,67 @@
-Welcome to the valve-ctl 2.0 wiki!
+# Welcome to the valve-ctl 2.0 wiki!
 
-* Easy to Find out these tags : **[Fix Error]** / **[Develop]** / **[Update]**
+_Easy to Find out these tags_ : _**[Fix Error]** / **[Develop]** / **[Update]**_
 ***
 
-#120: **[Fix Error]**
+***
+#150: **[Update]** `valve help` main help
+#149: **[Update]** Add CODEOWNER
+***
+#147: **[Fix Error]** `valve top` if statement in -v option error 
+***
+#146: **[Develop]** `valve toolbox install` add helm plugin
+***
+#145: **[Fix Error]** `valve chart` not register variable(CHARTMUSEUM, REGISTRY)
+***
+#144: **[Fix Error]** `valve install` config error
+#143: **[Update]** `valve toolbox install` add tool(tfenv)
+***
+#142: **[Fix Error]** `valve chart version`
+***
+#141: 
+- **[Update]** `valve install` Add & modify default repository
+- **[Update]** `valve repo add`
+- **[Update]** `valve repo list`
+- **[Update]** `valve search`
+- **[Update]** `valve fetch`
+- **[Update]** `valve on`
+***
+#140: **[Update]** builder add comments
+***
+#139: **[Develop]** `valve config --edit`
+#138:
+- **[Fix Error]** `valve install`
+- **[Update]** valve developer mode -> add symbolic link with main source
+- **[Fix Error]** `valve -h`
+***
+#137: **[Update]** Add `terraform template`
+***
+#136: 
+- **[Develop]** valve-template 
+- **[Fix Error]** `valve fetch` using valve-template
+***
+#133: **[Fix Error]** `valve search`
+#132: **[Fix Error]** change command order in npm template 
+***
+#131: **[Fix Error]** `valve off`
+
+#130:
+- **[Develop]** add valve developer mode
+- **[Update]** `valve on` remove if statement
+***
+#129: **[Fix Error]** if statement in -v option error 
+***
+#126: **[Develop]** `valve fetch`
+***
+#124: **[Fix Error]** `valve toolbox install` _get_yaml function not found
+***
+#123: **[Fix Error]** `valve toolbox install` .valve directory not found
+
+#122: **[Fix Error]** `valve toolbox install` When valve deploy apps, development namespace not found
+***
+#121: **[Fix Error]** `valve log -f` follow option error
+
+#120: **[Fix Error]** `valve on` find chart version error
 
 #119: **[Develop]**`valve config`
 
