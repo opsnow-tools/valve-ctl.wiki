@@ -1,6 +1,6 @@
 Welcome to the valve-ctl 2.0 wiki!
 
-Easy to Find out these tags **[Fix Error]** / **[Develop]** / **[Update]**
+* Easy to Find out these tags : **[Fix Error]** / **[Develop]** / **[Update]**
 ***
 
 #120: **[Fix Error]**
